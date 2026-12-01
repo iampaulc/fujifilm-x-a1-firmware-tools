@@ -1,0 +1,30 @@
+{
+  "model": "X-A1",
+  "slug": "x-a1",
+  "processor": "Unknown",
+  "file": "FWUP0003.DAT",
+  "version": "1.80",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "999afd6396cfaed54134a708326ed9a75d319bea2fac85133e66525cde540754",
+  "streams": [
+    {
+      "file": "stream_00_0x16025c.bin",
+      "offsetHex": "0x16025c",
+      "wordBits": 32,
+      "baseHex": "0x61c400",
+      "entryHex": "0x69cdf8",
+      "gzName": "stream_00_0x16025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x2c025c.bin",
+      "offsetHex": "0x2c025c",
+      "wordBits": 32,
+      "baseHex": "0xbf19c0",
+      "entryHex": "0xd98560",
+      "gzName": "stream_01_0x2c025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
